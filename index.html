@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Coloroma</title>
+</head>
+<body>
+    <div id = "parent">
+        <div id="child1">
+
+            <h1 id ="heading">Coloroma</h1>
+
+        </div>
+        <div id="child2">
+
+            <div id ="area" contenteditable="true"> Type your text here...</div>
+
+        </div>
+        <div id="child3">
+
+            <button id="download">Download</button>
+
+        </div>
+        <div id="child4">
+
+            <div id="bgcolor">
+
+                <h2>Choose Background Color</h2>
+
+                <button class="btn" style="background-color: brown;" onclick="changeBgColor('red')"></button>
+                <button class="btn" style="background-color: green;" onclick="changeBgColor('green')"></button>
+                <button class="btn" style="background-color: yellow;" onclick="changeBgColor('yellow')"></button>
+                <button class="btn" style="background-color: blueviolet;" onclick="changeBgColor('blueviolet')"></button>
+                <button class="btn" style="background-color: pink;" onclick="changeBgColor('pink')"></button>
+                <button class="btn" style="background-color: indianred;" onclick="changeBgColor('indianred')"></button>
+                <input type="color" oninput="changeBgColor(event.target.value)">
+            </div>
+            <div id="textcolor">
+                 <div>
+                 <h2>Choose Text Color</h2>
+
+                 <button class="btn" style="background-color: greenyellow;" onclick="changeTextColor('greenyellow')"></button>
+                 <button class="btn" style="background-color: gray;" onclick="changeTextColor('gray')"></button>
+                 <button class="btn" style="background-color: goldenrod;" onclick="changeTextColor('goldenrod')"></button>
+                 <button class="btn" style="background-color: blue;" onclick="changeTextColor('blue')"></button>
+                 <button class="btn" style="background-color: pink;" onclick="changeTextColor('pink')"></button>
+                 <button class="btn" style="background-color: yellow;" onclick="changeTextColor('yellow')"></button>
+                <input type="color" oninput="changeBgColor(event.target.value)">
+                </div>
+
+            </div>
+            <div id="bgimage">
+
+                 <h2>Choose Background image</h2>
+                 <button class="btn" style="background-image:url('bg1.ima.jpeg') ;"onclick="changeBgImage('bg1.ima.jpeg')"></button>
+                 <button class="btn" style="background-image:url('bg2.ima.jpeg') ;"onclick="changeBgImage('bg2.ima.jpeg')"></button>
+                 <button class="btn" style="background-image:url('bg3.ima.jpeg') ;"onclick="changeBgImage('bg3.ima.jpeg')"></button>
+                 <button class="btn" style="background-image:url('bg4.ima.jpeg') ;"onclick="changeBgImage('bg4.ima.jpeg')"></button>
+                  <button class="btn" style="background-image:url('bg5.img.jpeg') ;"onclick="changeBgImage('bg5.img.jpeg')"></button>
+
+
+            </div>
+            <div id="font">
+
+                 <h2>Choose Font Family</h2><br>
+
+                <span style = "font-family: verdana;" onclick="changeFont('verdana')">verdana</span><br>
+                <span style = "font-family: cursive;" onclick="changeFont('cursive')">cursive</span><br>
+                <span style = "font-family: Tahoma;" onclick="changeFont('Tahoma')">Tahoma</span><br>
+                <span style = "font-family: Courier;" onclick="changeFont('Courier')">Courier</span>
+                
+            </div>
+        </div>
+    </div>
+
+
+
+    <script src = script.js></script>
+</body>
+</html>
